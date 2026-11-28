@@ -40,7 +40,7 @@ YT_URL = "https://www.youtube.com/@pachinko_iinkai"
 # 解析を説明するプライバシーポリシーの節（<!--GC-->…<!--/GC-->）も出さない。
 # 空のときだけ使う旧文言は <!--NOGC-->…<!--/NOGC--> で囲む（コードを入れると逆に消える）。
 GC_CODE = "luckys4900"
-GC_SINCE = "2026-11-27"   # 有効化した日（例 2026-12-01）。site-privacy の改定日に入る
+GC_SINCE = "2026-11-28"   # 有効化した日（例 2026-12-01）。site-privacy の改定日に入る
 FONT_V = fonts.font_versions()  # fonts/*.woff2 の版番号（ファイルの中身のハッシュ）。fonts.run() の後に更新される
 JOST_URL = "https://fonts.googleapis.com/css2?family=Jost:wght@400;600&amp;display=swap"
 PRELOAD_WEIGHTS = ()  # フォントの preload は LCP 画像と帯域を取り合うため外した（swap で必要になった時に読む）
