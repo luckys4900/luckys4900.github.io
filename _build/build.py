@@ -23,7 +23,7 @@ import images  # noqa: E402  縮小版画像と srcset・sizes
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = os.path.join(ROOT, "_build", "pages")
 SITE = "https://luckys4900.github.io"
-UPDATED = "2026-11-25"
+UPDATED = "2026-11-29"
 BRAND = "PS Tool Factory"
 
 
@@ -181,7 +181,8 @@ def _render(meta, body):
     if layout == "wide":
         main_html = '<main id="main" class="wide">\n' + body + '</main>'
     else:
-        main_html = '<main id="main" class="page"><div class="prose">\n' + body + '</div></main>'
+        pc = "prose " + meta["prose"] if meta.get("prose") else "prose"
+        main_html = '<main id="main" class="page"><div class="' + pc + '">\n' + body + '</div></main>'
     lcp_link = "<!--LCP-->"
     return f"""<!doctype html>
 <html lang="ja">

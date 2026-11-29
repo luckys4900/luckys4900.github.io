@@ -1,22 +1,29 @@
 title: アプリ開発
 desc: Android アプリ「小役番長」（Google Play で公開中）、「遊技収支ノート」（テスト中）、「バンドスコアメイカー」（開発中）の 3 本について、担当範囲・ねらい・工夫と実際の画面を紹介する制作実績です。
 out: works/apps.html
+prose: prose-wide
 ---
+<div class="apps-hero">
+<div class="apps-hero-tx">
 <p class="crumb"><a href="/">トップ</a> › <a href="/works/">制作実績</a> › アプリ開発</p>
 <span class="eyebrow">App Development</span>
 <h1>アプリ開発</h1>
-<p class="lead">企画・デザイン・開発から、公開後のストア運用まで自分で担当した Android アプリです。ここでは、公開中の 1 本、テスト中の 1 本、開発中の 1 本を、ねらいと工夫、実際の画面とあわせて紹介します。</p>
-<div class="hk-say hk-say-top"><span class="hk-ic f-studio"><img src="/img/hikari/master/face_front_studio.png" alt="" width="389" height="428" loading="lazy"></span><p class="hk-bub">アプリは 3 本。実際の画面を載せたよ。画像を押すと大きく見られるよ。</p></div>
-
-<nav class="app-toc" aria-label="アプリへのページ内リンク">
-<a href="#koyaku"><img src="/img/app-latest/koyaku-trio-wide.webp" alt="" width="1200" height="750" loading="lazy"><span class="st ok">Google Play で公開中</span><b>小役番長</b></a>
-<a href="#ledger"><img src="/img/app-latest/ledger-trio.webp" alt="" width="1200" height="750" loading="lazy"><span class="st">テスト中</span><b>遊技収支ノート</b></a>
-<a href="#bandscore"><img src="/img/works/apps/bsm-card.webp" alt="" width="1200" height="750" loading="lazy"><span class="st">開発中（未公開）</span><b>バンドスコアメイカー</b></a>
+<p class="lead">企画・デザイン・開発から、公開後のストア運用まで自分で担当した Android アプリです。公開中の 1 本、テスト中の 1 本、開発中の 1 本を、ねらいと工夫、実際の画面とあわせて紹介します。</p>
+<div class="hk-say"><span class="hk-ic f-studio"><img src="/img/hikari/master/face_front_studio.png" alt="" width="389" height="428" loading="lazy"></span><p class="hk-bub">アプリは 3 本。実際の画面を載せたよ。画像を押すと大きく見られるよ。</p></div>
+<nav class="app-chips" aria-label="アプリへのページ内リンク">
+<a href="#koyaku">小役番長<small>公開中</small></a>
+<a href="#ledger">遊技収支ノート<small>テスト中</small></a>
+<a href="#bandscore">バンドスコアメイカー<small>開発中</small></a>
 </nav>
+</div>
+<figure class="apps-hero-shot"><img src="/img/app-latest/koyaku-counter.webp" alt="小役番長の縦向きのカウンター画面。機種を選んで小役ごとのボタンを押して数える" width="360" height="800" fetchpriority="high"><figcaption>小役番長のカウンター画面（数値は説明用のサンプル）</figcaption></figure>
+</div>
 
 <p class="note">画面の数値は説明用のサンプルです。ダウンロード数や評価などの数字は載せていません。</p>
 
-<h2 id="koyaku">小役番長 ── スロットの小役をワンタップで数える</h2>
+<section class="app-sec" id="koyaku">
+<div class="app-tx">
+<h2>小役番長 ── スロットの小役をワンタップで数える</h2>
 <p>スロットの実戦中に、小役の出現回数をすばやく記録し、ゲーム数から確率を表示する Android アプリです。Google Play で公開しています。通信なしで動作します。</p>
 <dl class="case-dl pf-dl">
 <div><dt>担当</dt><dd>企画・デザイン・開発・ストア運用</dd></div>
@@ -24,14 +31,18 @@ out: works/apps.html
 <div><dt>ねらい</dt><dd>実戦中の片手でも、押した瞬間に数えられて、確率がその場で分かる</dd></div>
 <div><dt>工夫</dt><dd>回数とゲーム数から確率を表示し、押し間違えは取り消しで戻せます。アプリを閉じても続きから再開できる自動保存と、実践履歴に対応しています。</dd></div>
 </dl>
-<div class="gallery poster apps-eq">
-<figure><a class="zoom" href="/img/app-latest/koyaku-counter.webp"><img src="/img/app-latest/koyaku-counter.webp" alt="小役番長の縦向きのカウンター画面。機種を選んで小役を数える" width="360" height="800" loading="lazy"></a><figcaption><b>カウンター</b>: 小役ごとのボタンを押すだけで数える</figcaption></figure>
-<figure><a class="zoom" href="/img/app-latest/koyaku-estimate.webp"><img src="/img/app-latest/koyaku-estimate.webp" alt="小役番長の設定推測の画面。設定ごとの可能性を表示" width="360" height="800" loading="lazy"></a><figcaption><b>設定推測（参考）</b>: 設定ごとの可能性の目安を表示</figcaption></figure>
-<figure><a class="zoom" href="/img/app-latest/koyaku-history.webp"><img src="/img/app-latest/koyaku-history.webp" alt="小役番長の実践履歴の画面" width="360" height="800" loading="lazy"></a><figcaption><b>実践履歴</b>: 過去の実戦を見返せる</figcaption></figure>
-</div>
 <p class="cta-btns"><a class="btn-y" href="https://play.google.com/store/apps/details?id=jp.pstool.koyaku&amp;referrer=utm_source%3Dpstool_site%26utm_medium%3Dreferral%26utm_campaign%3Dworks_apps" rel="noopener" data-goatcounter-click="play-koyaku-apps">Google Play で見る</a><a class="btn-w" href="/koyaku/">小役番長の紹介ページ</a></p>
+</div>
+<div class="gallery poster apps-eq">
+<figure><a class="zoom" href="/img/app-latest/koyaku-estimate.webp"><img src="/img/app-latest/koyaku-estimate.webp" alt="小役番長の設定推測の画面。設定ごとの可能性を棒グラフで表示" width="360" height="800" loading="lazy"></a><figcaption><b>設定推測</b>（参考）</figcaption></figure>
+<figure><a class="zoom" href="/img/app-latest/koyaku-pro.webp"><img src="/img/app-latest/koyaku-pro.webp" alt="小役番長の Pro 機能の案内画面。できること、買い切り購入、7日間無料で試す" width="360" height="800" loading="lazy"></a><figcaption><b>Pro 機能</b>の案内</figcaption></figure>
+<figure><a class="zoom" href="/img/app-latest/koyaku-settings.webp"><img src="/img/app-latest/koyaku-settings.webp" alt="小役番長の設定画面。画面の配色、カウント時の振動、左手操作など" width="360" height="800" loading="lazy"></a><figcaption><b>設定</b>画面</figcaption></figure>
+</div>
+</section>
 
-<h2 id="ledger">遊技収支ノート ── 収支を日ごとに記録して振り返る</h2>
+<section class="app-sec rev" id="ledger">
+<div class="app-tx">
+<h2>遊技収支ノート ── 収支を日ごとに記録して振り返る</h2>
 <p>パチンコ・パチスロの収支を日ごとに記録し、集計で振り返る Android の記録帳です。記録は端末内に保存します。現在は Google Play の内部テストで動作を確かめています。</p>
 <dl class="case-dl pf-dl">
 <div><dt>担当</dt><dd>企画・デザイン・開発</dd></div>
@@ -39,14 +50,18 @@ out: works/apps.html
 <div><dt>ねらい</dt><dd>実戦のあとに、数字だけを手早く残し、あとから月・年の単位で振り返れる</dd></div>
 <div><dt>工夫</dt><dd>カレンダー・分析・比較の画面で振り返れます。月・年の合計や、ホール別・機種別の集計にも対応しています。</dd></div>
 </dl>
-<div class="gallery poster apps-eq">
-<figure><a class="zoom" href="/img/app-latest/ledger-entry.webp"><img src="/img/app-latest/ledger-entry.webp" alt="遊技収支ノートの収支入力の画面。投資と回収の金額を入力する" width="360" height="800" loading="lazy"></a><figcaption><b>収支入力</b>: 投資と回収を入れて保存</figcaption></figure>
-<figure><a class="zoom" href="/img/app-latest/ledger-calendar.webp"><img src="/img/app-latest/ledger-calendar.webp" alt="遊技収支ノートのカレンダーの画面。日ごとの収支と月合計" width="360" height="738" loading="lazy"></a><figcaption><b>カレンダー</b>: 日ごとの収支と月合計</figcaption></figure>
-<figure><a class="zoom" href="/img/app-latest/ledger-analysis.webp"><img src="/img/app-latest/ledger-analysis.webp" alt="遊技収支ノートの分析の画面。機種別の収支の集計" width="360" height="800" loading="lazy"></a><figcaption><b>分析</b>: ホール別・機種別に集計</figcaption></figure>
-</div>
 <p class="cta-btns"><a class="btn-w" href="/ledger/">遊技収支ノートの紹介ページ</a></p>
+</div>
+<div class="gallery poster apps-eq">
+<figure><a class="zoom" href="/img/app-latest/ledger-entry.webp"><img src="/img/app-latest/ledger-entry.webp" alt="遊技収支ノートの収支入力の画面。投資と回収の金額を入力する" width="360" height="800" loading="lazy"></a><figcaption><b>収支入力</b></figcaption></figure>
+<figure><a class="zoom" href="/img/app-latest/ledger-calendar-800.webp"><img src="/img/app-latest/ledger-calendar-800.webp" alt="遊技収支ノートのカレンダーの画面。日ごとの収支と月合計" width="360" height="800" loading="lazy"></a><figcaption><b>カレンダー</b></figcaption></figure>
+<figure><a class="zoom" href="/img/app-latest/ledger-analysis.webp"><img src="/img/app-latest/ledger-analysis.webp" alt="遊技収支ノートの分析の画面。機種別の収支の集計" width="360" height="800" loading="lazy"></a><figcaption><b>分析</b></figcaption></figure>
+</div>
+</section>
 
-<h2 id="bandscore">バンドスコアメイカー ── 音源からバンド譜へ（開発中）</h2>
+<section class="app-sec" id="bandscore">
+<div class="app-tx">
+<h2>バンドスコアメイカー ── 音源からバンド譜へ（開発中）</h2>
 <p>曲の音源をギター・ベース・ドラムに分け、MIDI・MusicXML・TAB 譜（PDF）に書き出す採譜アプリです。まだ公開していません。</p>
 <dl class="case-dl pf-dl">
 <div><dt>担当</dt><dd>企画・設計・開発</dd></div>
@@ -54,11 +69,13 @@ out: works/apps.html
 <div><dt>ねらい</dt><dd>耳コピに時間がかかる曲を、音源から譜面のたたき台まで自動で作る</dd></div>
 <div><dt>工夫</dt><dd>処理は端末内で行います。Galaxy 実機で 5 分の曲を約 80 秒で処理できました（2026年11月の試験）。採譜の精度を 100 点満点で測る評価の仕組みを作り、基準を満たした段階で公開する計画です。</dd></div>
 </dl>
-<div class="gallery poster bsm-pair">
-<figure><a class="zoom" href="/img/works/apps/bsm-screen.webp"><img src="/img/works/apps/bsm-screen.webp" alt="バンドスコアメイカーの結果画面。バンド譜のプレビューと、BandScore・Guitar・Bass・Drums の切り替え、MIDI・MusicXML の書き出しボタン" width="540" height="1170" loading="lazy"></a><figcaption><b>結果画面（Galaxy 実機）</b>: パートごとの切り替えと書き出し</figcaption></figure>
-<figure><a class="zoom" href="/img/works/apps/bsm-guitar-tab.webp"><img src="/img/works/apps/bsm-guitar-tab.webp" alt="書き出したギターの TAB 譜 PDF の 1 ページ目。五線譜と TAB 譜が並ぶ" width="1100" height="1556" loading="lazy"></a><figcaption><b>書き出した TAB 譜（PDF の 1 ページ目）</b></figcaption></figure>
 </div>
-<p class="note">入力した音源は Slakh2100（CC BY 4.0）の試験用データです。画面と TAB 譜は試験の結果で、開発中のものです。</p>
+<div class="gallery poster bsm-pair">
+<figure><a class="zoom" href="/img/works/apps/bsm-screen.webp"><img src="/img/works/apps/bsm-screen.webp" alt="バンドスコアメイカーの結果画面。バンド譜のプレビューと、BandScore・Guitar・Bass・Drums の切り替え、MIDI・MusicXML の書き出しボタン" width="540" height="1170" loading="lazy"></a><figcaption><b>結果画面</b>（Galaxy 実機）</figcaption></figure>
+<figure><a class="zoom" href="/img/works/apps/bsm-guitar-tab.webp"><img src="/img/works/apps/bsm-guitar-tab.webp" alt="書き出したギターの TAB 譜 PDF の 1 ページ目。五線譜と TAB 譜が並ぶ" width="1100" height="1556" loading="lazy"></a><figcaption><b>TAB 譜</b>（PDF の 1 ページ目）</figcaption></figure>
+</div>
+<p class="note app-note">入力した音源は Slakh2100（CC BY 4.0）の試験用データです。画面と TAB 譜は試験の結果で、開発中のものです。</p>
+</section>
 
 <h2>進め方</h2>
 <ol class="flow">
