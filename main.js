@@ -131,6 +131,10 @@
       var sep = d.createElement("li"); sep.className = "sep"; sep.textContent = "ほかのページ"; ul.appendChild(sep);
       ul.insertAdjacentHTML("beforeend", site);
     }
+    // 狭い画面: 最初の画面では隠し、スクロールを始めたら出す（内容に重ねない）
+    function waitFab() { fab.classList.toggle("hk-wait", menu.hidden && (window.pageYOffset || d.documentElement.scrollTop) < 40); }
+    waitFab();
+    window.addEventListener("scroll", waitFab, { passive: true });
     function set(open) {
       menu.hidden = !open;
       btn.setAttribute("aria-expanded", open ? "true" : "false");

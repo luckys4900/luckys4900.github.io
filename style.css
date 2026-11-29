@@ -1126,8 +1126,7 @@ th{white-space:nowrap}
 .gallery figure:has(a.zoom) figcaption{padding-right:48px}
 /* 催事ページの並べ方: 高さ・下端をそろえる */
 .gallery.hanawado{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:14px}
-.gallery.hanawado img{aspect-ratio:5/7;object-fit:cover;object-position:top;background:#fff}
-.gallery.hanawado figure:last-child img{object-fit:contain}
+.gallery.hanawado img{aspect-ratio:900/1272;object-fit:contain;object-position:top;background:#fff}
 @media (max-width:640px){.gallery.hanawado{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.gallery.hanawado figure{flex:0 0 62%;scroll-snap-align:start}}
 .gallery.combo{align-items:stretch}
 .gallery.combo.eq{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -1215,3 +1214,14 @@ th{white-space:nowrap}
 .feat-toggle:checked ~ .feat-more-btn{display:none}
 }
 .gallery.apps-eq,.gallery.bsm-pair{align-items:stretch}
+.app-sec .app-tx{display:flex;flex-direction:column}
+.app-sec .app-tx .cta-btns{margin-top:auto;padding-top:18px}
+/* 狭い画面: 注目の事例 CASE 01 はチラシ 1 枚を大きく、残りを下に 2 列 */
+@media (max-width:640px){
+.case-vis-3{grid-template-columns:1fr 1fr;align-items:start}
+.case-vis-3 img:nth-child(2){transform:none}
+.case-vis-3 img:first-child{grid-column:1 / -1;height:280px;object-fit:cover;object-position:top}
+/* ちびキャラ: スクロールを始めるまで隠す */
+.hk-fab{transition:opacity .25s ease,transform .25s ease}
+.hk-fab.hk-wait{opacity:0;pointer-events:none;transform:translateY(10px)}
+}
