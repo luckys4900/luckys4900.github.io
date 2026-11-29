@@ -1129,6 +1129,3 @@ th{white-space:nowrap}
 .gallery.apps-eq img{aspect-ratio:9/20;object-fit:cover;object-position:top}
 .gallery.bsm-pair{grid-template-columns:46fr 70.7fr}
 @media (max-width:640px){.gallery.apps-eq{gap:8px}.gallery.bsm-pair{gap:10px}}
-.prose .flow.flow4{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:760px){.prose .flow.flow4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:360px){.prose .flow.flow4{grid-template-columns:1fr}}
