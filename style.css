@@ -1228,3 +1228,4 @@ th{white-space:nowrap}
 }
 /* 狭い画面: 表の中の長い英数字（URL など）で表が画面からはみ出さないようにする */
 @media (max-width:640px){.prose td{overflow-wrap:anywhere}}
+.prose td.nw{white-space:nowrap;overflow-wrap:normal}
