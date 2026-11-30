@@ -1226,3 +1226,5 @@ th{white-space:nowrap}
 .hk-fab{transition:opacity .25s ease,transform .25s ease,visibility 0s}
 .hk-fab.hk-wait{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease,visibility 0s .25s}
 }
+/* 狭い画面: 表の中の長い英数字（URL など）で表が画面からはみ出さないようにする */
+@media (max-width:640px){.prose td{overflow-wrap:anywhere}}
