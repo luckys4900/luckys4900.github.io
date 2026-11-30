@@ -23,7 +23,7 @@ import images  # noqa: E402  縮小版画像と srcset・sizes
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = os.path.join(ROOT, "_build", "pages")
 SITE = "https://luckys4900.github.io"
-UPDATED = "2026-11-29"
+UPDATED = "2026-11-30"
 BRAND = "PS Tool Factory"
 
 

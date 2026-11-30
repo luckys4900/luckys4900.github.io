@@ -1127,6 +1127,7 @@ th{white-space:nowrap}
 /* 催事ページの並べ方: 高さ・下端をそろえる */
 .gallery.hanawado{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:14px}
 .gallery.hanawado img{aspect-ratio:900/1272;object-fit:contain;object-position:top;background:#fff}
+.gallery.hanawado figure:nth-child(3) img{object-fit:cover}
 @media (max-width:640px){.gallery.hanawado{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.gallery.hanawado figure{flex:0 0 62%;scroll-snap-align:start}}
 .gallery.combo{align-items:stretch}
 .gallery.combo.eq{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -1220,8 +1221,8 @@ th{white-space:nowrap}
 @media (max-width:640px){
 .case-vis-3{grid-template-columns:1fr 1fr;align-items:start}
 .case-vis-3 img:nth-child(2){transform:none}
-.case-vis-3 img:first-child{grid-column:1 / -1;height:280px;object-fit:cover;object-position:top}
+.case-vis-3 img:first-child{grid-column:1 / -1;height:auto;aspect-ratio:900/866;object-fit:cover;object-position:top}
 /* ちびキャラ: スクロールを始めるまで隠す */
-.hk-fab{transition:opacity .25s ease,transform .25s ease}
-.hk-fab.hk-wait{opacity:0;pointer-events:none;transform:translateY(10px)}
+.hk-fab{transition:opacity .25s ease,transform .25s ease,visibility 0s}
+.hk-fab.hk-wait{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease,visibility 0s .25s}
 }

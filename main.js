@@ -132,9 +132,11 @@
       ul.insertAdjacentHTML("beforeend", site);
     }
     // 狭い画面: 最初の画面では隠し、スクロールを始めたら出す（内容に重ねない）
-    function waitFab() { fab.classList.toggle("hk-wait", menu.hidden && (window.pageYOffset || d.documentElement.scrollTop) < 40); }
+    function waitFab() { fab.classList.toggle("hk-wait", menu.hidden && d.documentElement.scrollHeight - window.innerHeight > 80 && (window.pageYOffset || d.documentElement.scrollTop) < 40); }
     waitFab();
     window.addEventListener("scroll", waitFab, { passive: true });
+    window.addEventListener("resize", waitFab);
+    window.addEventListener("load", waitFab);
     function set(open) {
       menu.hidden = !open;
       btn.setAttribute("aria-expanded", open ? "true" : "false");
