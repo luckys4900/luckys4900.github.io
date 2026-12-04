@@ -1261,7 +1261,7 @@ th{white-space:nowrap}
 .hk-lanes{margin-bottom:20px}
 .hk-lanes li.hk-lanes-lbl{border:0;background:none;padding:3px 0 3px 4px;color:var(--mut);font-weight:700}
 .hk-world-grid figcaption span{white-space:nowrap}
-.hk-motion-cta .btn-y{word-break:keep-all;overflow-wrap:anywhere}
+.hk-motion-cta .hk-nw{display:inline-block}
 .hk-fab.is-tucked{opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .2s,transform .2s}
 .hk-world-grid .hk-feat{display:flex;flex-direction:column}
 .hk-world-grid .hk-feat video{flex:1 1 auto;height:auto;min-height:0;object-position:50% 0}
