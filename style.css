@@ -1240,7 +1240,7 @@ th{white-space:nowrap}
 .hk-lanes li.is-open a{color:var(--fg);font-weight:700}
 .hk-lanes li.is-open span{background:#5e4caa;color:#fff}
 .hk-world{--w:#5e4caa;--wbg:#f4f0fd;margin:0 0 22px;padding:18px 18px 20px;border-radius:var(--r);background:var(--wbg);border-top:4px solid var(--w)}
-.hk-w-greeting{--w:#c2477a;--wbg:#fdf0f5}
+.hk-w-greeting{--w:#a8325f;--wbg:#fdf0f5}
 .hk-world-hd h3{margin:0 0 4px;font-size:1.12rem;color:var(--w)}
 .hk-world-hd p{margin:0 0 14px;font-size:.92rem;color:var(--fg)}
 .hk-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
