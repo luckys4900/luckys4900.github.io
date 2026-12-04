@@ -205,3 +205,6 @@
 
 // ヒカリの動く素材: 動きを減らす設定では自動再生しない（ポスター画像のまま）
 (function(){if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('video.hk-mv').forEach(function(v){v.removeAttribute('autoplay');v.pause();});})();
+
+/* スマホでは、用途別の動画が画面にある間だけヒカリの案内ボタンを隠す（動画に重ねない） */
+(function(){var fab=document.getElementById('hkFab');var ws=document.querySelectorAll('.hk-world-grid');if(!fab||!ws.length||!('IntersectionObserver' in window))return;var on=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on.add(e.target);else on.delete(e.target);});fab.classList.toggle('is-tucked',on.size>0&&window.innerWidth<=600);});ws.forEach(function(w){io.observe(w);});})();

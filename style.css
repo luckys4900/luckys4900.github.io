@@ -1249,6 +1249,8 @@ th{white-space:nowrap}
 .hk-world-grid figcaption{padding:8px 10px 10px;font-size:.84rem;line-height:1.45}
 .hk-world-grid figcaption b{display:block}
 .hk-world-grid figcaption span{display:block;font-size:.74rem;color:var(--mut)}
+.hk-fab.is-tucked{opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .2s,transform .2s}
+.hk-cta-line{margin:14px 0 0;font-size:.92rem}
 .hk-pending{margin:0 0 8px;padding:16px 18px;border:1px dashed #b9b3c9;border-radius:var(--r);background:var(--bg2)}
 .hk-pending h3{margin:0 0 4px;font-size:1rem}
 .hk-pending > p{margin:0 0 10px;font-size:.88rem;color:var(--mut)}
