@@ -202,3 +202,6 @@
     a.replaceWith(f);
   });
 })();
+
+// ヒカリの動く素材: 動きを減らす設定では自動再生しない（ポスター画像のまま）
+(function(){if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('video.hk-mv').forEach(function(v){v.removeAttribute('autoplay');v.pause();});})();
